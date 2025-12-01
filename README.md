@@ -28,7 +28,24 @@ This Apify actor scrapes hotel information from [Holidaycheck.de](https://www.ho
 | Stat | Value |
 |------|-------|
 | **Version** | `0.1.5` |
-| **Last Update** | Nov 30, 2025 |
+| **Last Update** | Dec 1, 2025 |
+
+---
+
+
+
+## 💻 Integration Examples
+
+This repository includes example code showing how to integrate the `holidaycheck-scraper` actor into your projects.
+
+You can find example implementations in the [`examples/`](./examples) folder:
+- **TypeScript/JavaScript**: See [`examples/typescript/`](./examples/typescript) for a complete TypeScript example
+- **Python**: See [`examples/python/`](./examples/python) for a complete Python example
+
+Each example includes:
+- Ready-to-use code templates
+- Setup instructions
+- Documentation links
 
 ---
 
